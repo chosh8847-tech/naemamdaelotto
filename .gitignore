@@ -1,0 +1,38 @@
+# 다시 받거나 만들 수 있는 것
+node_modules
+dist
+dist-pc
+화면사진
+*.log
+내맘대로또_PC에서열기.html
+android/build
+android/app/build
+android/.gradle
+
+# 앱 설치 파일
+*.apk
+*.aab
+
+# 내 컴퓨터에만 맞는 설정
+local.properties
+.DS_Store
+Thumbs.db
+
+# 비밀번호, 열쇠, 앱 서명 키: 절대 올리지 않는다
+.env
+.env.*
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
+*.key
+keystore.properties
+key.properties
+signing.properties
+secrets.properties
+google-services.json
+*password*
+*secret*
+*credential*
+*비밀번호*
